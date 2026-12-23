@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ДЗ 9 · MCP агенты</title><link rel="stylesheet" href="/assets/style.css"></head>
+<body>
+<main>
+<header><div class="eyebrow">ПРАКТИКА · ДЗ 9</div><h1 id="title">Агент с инструментами</h1><p id="subtitle">Python · Responses API · MCP</p><span id="badge">MCP</span></header>
+<div class="layout">
+<section class="card chat"><div class="sectionhead"><h2>Диалог</h2><span class="muted">История текущей сессии</span></div>
+<div id="messages" aria-live="polite"><p class="empty">Напишите запрос — агент выберет инструмент.</p></div>
+<div id="confirmation" hidden><p id="change"></p><button id="confirm">Подтвердить изменение</button> <button class="secondary" id="cancel">Отменить</button></div>
+<form id="form"><label for="message">Ваш запрос</label><textarea id="message" placeholder="Введите сообщение…" rows="3" required maxlength="4000"></textarea><div class="sendrow"><span id="status" role="status">Готов к запросу</span><button id="send">Отправить</button></div></form>
+<label id="offline" class="toggle" hidden><input type="checkbox" id="broken"> Имитировать недоступность сервера</label>
+</section>
+<aside>
+<section class="card" id="tablecard" hidden><div class="sectionhead"><h2>Заявки</h2><button class="secondary" id="refresh">Обновить</button></div><p class="muted">requests.xlsx · лист «Заявки» · чтение через MCP</p><div class="tablewrap"><table><thead><tr><th>ID</th><th>Клиент</th><th>Проблема</th><th>Статус</th></tr></thead><tbody id="rows"></tbody></table></div><p id="tableerror" role="alert"></p></section>
+<section class="card"><div class="sectionhead"><h2>Журнал MCP</h2><span class="muted" id="count">0 событий</span></div><div id="logs"><p class="empty">Здесь появятся вызовы инструментов и результаты.</p></div></section>
+</aside>
+</div><footer>Учебный проект. Ключ хранится только на сервере. Данные инструментов показаны в журнале.</footer>
+</main><script src="/assets/app.js"></script>
+</body></html>

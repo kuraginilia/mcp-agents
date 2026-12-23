@@ -1,0 +1,12 @@
+.env
+.venv/
+.uv-cache/
+__pycache__/
+.pytest_cache/
+*.pyc
+pro/data/*
+!pro/data/requests.example.xlsx
+test-results/
+.runtime/
+*.log
+~$*.xlsx

@@ -1,0 +1,65 @@
+[
+  {
+    "time": "2026-12-23T10:38:35.816338+00:00",
+    "tool": "geocode_location",
+    "city": null,
+    "parameters": {
+      "name": "Екатеринбург",
+      "language": "ru",
+      "count": 1
+    },
+    "ok": true,
+    "result": {
+      "results": [
+        {
+          "id": 1486209,
+          "name": "Екатеринбург",
+          "latitude": 56.85733,
+          "longitude": 60.61529,
+          "elevation": 278.0,
+          "feature_code": "PPLA",
+          "country_code": "RU",
+          "country": "Россия",
+          "country_id": 2017370,
+          "timezone": "Asia/Yekaterinburg",
+          "population": 1495066,
+          "postcodes": null,
+          "admin1": "Свердловская Область",
+          "admin2": null,
+          "admin3": null,
+          "admin4": null
+        }
+      ],
+      "generationtime_ms": 0.176928
+    }
+  },
+  {
+    "time": "2026-12-23T10:38:36.109470+00:00",
+    "tool": "get_weather_forecast",
+    "city": null,
+    "parameters": {
+      "latitude": 56.85733,
+      "longitude": 60.61529,
+      "current_weather": true,
+      "wind_speed_unit": "ms",
+      "forecast_days": 1
+    },
+    "ok": true,
+    "result": {
+      "latitude": 56.856808,
+      "longitude": 60.56482,
+      "elevation": 266.0,
+      "timezone": "Asia/Yekaterinburg",
+      "timezone_abbreviation": "GMT+5",
+      "current_weather": {
+        "temperature": -7.2,
+        "windspeed": 2.98,
+        "winddirection": 256.0,
+        "weathercode": 71,
+        "time": "2026-12-23T15:30"
+      },
+      "hourly": null,
+      "daily": null
+    }
+  }
+]

@@ -1,0 +1,819 @@
+{
+  "kind": "lite",
+  "model": "gpt-6-luna",
+  "real_model": true,
+  "real_mcp": true,
+  "passed": true,
+  "started_at": "2026-12-23T11:13:26.925944+00:00",
+  "steps": [
+    {
+      "message": "Какая сейчас погода в Екатеринбурге?",
+      "answer": "Екатеринбург: -7 °C, снег; ветер 3.08 м/с. Время данных: 2026-12-23T16:00.",
+      "pending": null,
+      "logs": [
+        {
+          "time": "2026-12-23T11:13:33.776472+00:00",
+          "tool": "geocode_location",
+          "city": "Екатеринбург",
+          "parameters": {
+            "name": "Екатеринбург",
+            "count": 1,
+            "language": "ru",
+            "format": "json"
+          },
+          "ok": true,
+          "result": {
+            "results": [
+              {
+                "id": 1486209,
+                "name": "Екатеринбург",
+                "latitude": 56.85733,
+                "longitude": 60.61529,
+                "elevation": 278.0,
+                "feature_code": "PPLA",
+                "country_code": "RU",
+                "country": "Россия",
+                "country_id": 2017370,
+                "timezone": "Asia/Yekaterinburg",
+                "population": 1495066,
+                "postcodes": null,
+                "admin1": "Свердловская Область",
+                "admin2": null,
+                "admin3": null,
+                "admin4": null
+              }
+            ],
+            "generationtime_ms": 0.191224
+          }
+        },
+        {
+          "time": "2026-12-23T11:13:34.600848+00:00",
+          "tool": "get_weather_forecast",
+          "city": "Екатеринбург",
+          "parameters": {
+            "latitude": 56.85733,
+            "longitude": 60.61529,
+            "temperature_unit": "celsius",
+            "wind_speed_unit": "ms",
+            "forecast_days": 1,
+            "current_weather": true,
+            "timezone": "Asia/Yekaterinburg"
+          },
+          "ok": true,
+          "result": {
+            "latitude": 56.856808,
+            "longitude": 60.56482,
+            "elevation": 266.0,
+            "timezone": "Asia/Yekaterinburg",
+            "timezone_abbreviation": "GMT+5",
+            "current_weather": {
+              "temperature": -7.0,
+              "windspeed": 3.08,
+              "winddirection": 257.0,
+              "weathercode": 71,
+              "time": "2026-12-23T16:00"
+            },
+            "hourly": null,
+            "daily": null
+          }
+        },
+        {
+          "time": "2026-12-23T11:13:35.599033+00:00",
+          "tool": "interpret_weather_code",
+          "city": null,
+          "parameters": {
+            "weather_code": 71
+          },
+          "ok": true,
+          "result": {
+            "code": 71,
+            "description": "Slight snow fall",
+            "severity": "snow",
+            "icon": "https://openweathermap.org/img/wn/13d@2x.png"
+          }
+        }
+      ],
+      "fresh_logs": [
+        {
+          "time": "2026-12-23T11:13:33.776472+00:00",
+          "tool": "geocode_location",
+          "city": "Екатеринбург",
+          "parameters": {
+            "name": "Екатеринбург",
+            "count": 1,
+            "language": "ru",
+            "format": "json"
+          },
+          "ok": true,
+          "result": {
+            "results": [
+              {
+                "id": 1486209,
+                "name": "Екатеринбург",
+                "latitude": 56.85733,
+                "longitude": 60.61529,
+                "elevation": 278.0,
+                "feature_code": "PPLA",
+                "country_code": "RU",
+                "country": "Россия",
+                "country_id": 2017370,
+                "timezone": "Asia/Yekaterinburg",
+                "population": 1495066,
+                "postcodes": null,
+                "admin1": "Свердловская Область",
+                "admin2": null,
+                "admin3": null,
+                "admin4": null
+              }
+            ],
+            "generationtime_ms": 0.191224
+          }
+        },
+        {
+          "time": "2026-12-23T11:13:34.600848+00:00",
+          "tool": "get_weather_forecast",
+          "city": "Екатеринбург",
+          "parameters": {
+            "latitude": 56.85733,
+            "longitude": 60.61529,
+            "temperature_unit": "celsius",
+            "wind_speed_unit": "ms",
+            "forecast_days": 1,
+            "current_weather": true,
+            "timezone": "Asia/Yekaterinburg"
+          },
+          "ok": true,
+          "result": {
+            "latitude": 56.856808,
+            "longitude": 60.56482,
+            "elevation": 266.0,
+            "timezone": "Asia/Yekaterinburg",
+            "timezone_abbreviation": "GMT+5",
+            "current_weather": {
+              "temperature": -7.0,
+              "windspeed": 3.08,
+              "winddirection": 257.0,
+              "weathercode": 71,
+              "time": "2026-12-23T16:00"
+            },
+            "hourly": null,
+            "daily": null
+          }
+        },
+        {
+          "time": "2026-12-23T11:13:35.599033+00:00",
+          "tool": "interpret_weather_code",
+          "city": null,
+          "parameters": {
+            "weather_code": 71
+          },
+          "ok": true,
+          "result": {
+            "code": 71,
+            "description": "Slight snow fall",
+            "severity": "snow",
+            "icon": "https://openweathermap.org/img/wn/13d@2x.png"
+          }
+        }
+      ]
+    },
+    {
+      "message": "А в Казани?",
+      "answer": "Казань: 1.3 °C, пасмурно; ветер 1.5 м/с. Время данных: 2026-12-23T14:00.",
+      "pending": null,
+      "logs": [
+        {
+          "time": "2026-12-23T11:13:33.776472+00:00",
+          "tool": "geocode_location",
+          "city": "Екатеринбург",
+          "parameters": {
+            "name": "Екатеринбург",
+            "count": 1,
+            "language": "ru",
+            "format": "json"
+          },
+          "ok": true,
+          "result": {
+            "results": [
+              {
+                "id": 1486209,
+                "name": "Екатеринбург",
+                "latitude": 56.85733,
+                "longitude": 60.61529,
+                "elevation": 278.0,
+                "feature_code": "PPLA",
+                "country_code": "RU",
+                "country": "Россия",
+                "country_id": 2017370,
+                "timezone": "Asia/Yekaterinburg",
+                "population": 1495066,
+                "postcodes": null,
+                "admin1": "Свердловская Область",
+                "admin2": null,
+                "admin3": null,
+                "admin4": null
+              }
+            ],
+            "generationtime_ms": 0.191224
+          }
+        },
+        {
+          "time": "2026-12-23T11:13:34.600848+00:00",
+          "tool": "get_weather_forecast",
+          "city": "Екатеринбург",
+          "parameters": {
+            "latitude": 56.85733,
+            "longitude": 60.61529,
+            "temperature_unit": "celsius",
+            "wind_speed_unit": "ms",
+            "forecast_days": 1,
+            "current_weather": true,
+            "timezone": "Asia/Yekaterinburg"
+          },
+          "ok": true,
+          "result": {
+            "latitude": 56.856808,
+            "longitude": 60.56482,
+            "elevation": 266.0,
+            "timezone": "Asia/Yekaterinburg",
+            "timezone_abbreviation": "GMT+5",
+            "current_weather": {
+              "temperature": -7.0,
+              "windspeed": 3.08,
+              "winddirection": 257.0,
+              "weathercode": 71,
+              "time": "2026-12-23T16:00"
+            },
+            "hourly": null,
+            "daily": null
+          }
+        },
+        {
+          "time": "2026-12-23T11:13:35.599033+00:00",
+          "tool": "interpret_weather_code",
+          "city": null,
+          "parameters": {
+            "weather_code": 71
+          },
+          "ok": true,
+          "result": {
+            "code": 71,
+            "description": "Slight snow fall",
+            "severity": "snow",
+            "icon": "https://openweathermap.org/img/wn/13d@2x.png"
+          }
+        },
+        {
+          "time": "2026-12-23T11:13:38.063171+00:00",
+          "tool": "geocode_location",
+          "city": "Казань",
+          "parameters": {
+            "name": "Казань",
+            "count": 1,
+            "language": "ru",
+            "format": "json"
+          },
+          "ok": true,
+          "result": {
+            "results": [
+              {
+                "id": 551487,
+                "name": "Казань",
+                "latitude": 55.78874,
+                "longitude": 49.12214,
+                "elevation": 61.0,
+                "feature_code": "PPLA",
+                "country_code": "RU",
+                "country": "Россия",
+                "country_id": 2017370,
+                "timezone": "Europe/Moscow",
+                "population": 1243500,
+                "postcodes": null,
+                "admin1": "Татарстан",
+                "admin2": "Gorodskoy Okrug Kazan’",
+                "admin3": null,
+                "admin4": null
+              }
+            ],
+            "generationtime_ms": 0.146009
+          }
+        },
+        {
+          "time": "2026-12-23T11:13:39.119839+00:00",
+          "tool": "get_weather_forecast",
+          "city": "Казань",
+          "parameters": {
+            "latitude": 55.78874,
+            "longitude": 49.12214,
+            "temperature_unit": "celsius",
+            "wind_speed_unit": "ms",
+            "forecast_days": 1,
+            "current_weather": true,
+            "timezone": "Europe/Moscow"
+          },
+          "ok": true,
+          "result": {
+            "latitude": 55.79072,
+            "longitude": 49.10105,
+            "elevation": 70.0,
+            "timezone": "Europe/Moscow",
+            "timezone_abbreviation": "GMT+3",
+            "current_weather": {
+              "temperature": 1.3,
+              "windspeed": 1.5,
+              "winddirection": 217.0,
+              "weathercode": 3,
+              "time": "2026-12-23T14:00"
+            },
+            "hourly": null,
+            "daily": null
+          }
+        },
+        {
+          "time": "2026-12-23T11:13:39.988758+00:00",
+          "tool": "interpret_weather_code",
+          "city": null,
+          "parameters": {
+            "weather_code": 3
+          },
+          "ok": true,
+          "result": {
+            "code": 3,
+            "description": "Overcast",
+            "severity": "cloudy",
+            "icon": "https://openweathermap.org/img/wn/04d@2x.png"
+          }
+        }
+      ],
+      "fresh_logs": [
+        {
+          "time": "2026-12-23T11:13:38.063171+00:00",
+          "tool": "geocode_location",
+          "city": "Казань",
+          "parameters": {
+            "name": "Казань",
+            "count": 1,
+            "language": "ru",
+            "format": "json"
+          },
+          "ok": true,
+          "result": {
+            "results": [
+              {
+                "id": 551487,
+                "name": "Казань",
+                "latitude": 55.78874,
+                "longitude": 49.12214,
+                "elevation": 61.0,
+                "feature_code": "PPLA",
+                "country_code": "RU",
+                "country": "Россия",
+                "country_id": 2017370,
+                "timezone": "Europe/Moscow",
+                "population": 1243500,
+                "postcodes": null,
+                "admin1": "Татарстан",
+                "admin2": "Gorodskoy Okrug Kazan’",
+                "admin3": null,
+                "admin4": null
+              }
+            ],
+            "generationtime_ms": 0.146009
+          }
+        },
+        {
+          "time": "2026-12-23T11:13:39.119839+00:00",
+          "tool": "get_weather_forecast",
+          "city": "Казань",
+          "parameters": {
+            "latitude": 55.78874,
+            "longitude": 49.12214,
+            "temperature_unit": "celsius",
+            "wind_speed_unit": "ms",
+            "forecast_days": 1,
+            "current_weather": true,
+            "timezone": "Europe/Moscow"
+          },
+          "ok": true,
+          "result": {
+            "latitude": 55.79072,
+            "longitude": 49.10105,
+            "elevation": 70.0,
+            "timezone": "Europe/Moscow",
+            "timezone_abbreviation": "GMT+3",
+            "current_weather": {
+              "temperature": 1.3,
+              "windspeed": 1.5,
+              "winddirection": 217.0,
+              "weathercode": 3,
+              "time": "2026-12-23T14:00"
+            },
+            "hourly": null,
+            "daily": null
+          }
+        },
+        {
+          "time": "2026-12-23T11:13:39.988758+00:00",
+          "tool": "interpret_weather_code",
+          "city": null,
+          "parameters": {
+            "weather_code": 3
+          },
+          "ok": true,
+          "result": {
+            "code": 3,
+            "description": "Overcast",
+            "severity": "cloudy",
+            "icon": "https://openweathermap.org/img/wn/04d@2x.png"
+          }
+        }
+      ]
+    },
+    {
+      "message": "А в Москве?",
+      "answer": "Не удалось получить данные: MCP или модель недоступны. Погоду сообщить не могу.",
+      "pending": null,
+      "logs": [
+        {
+          "time": "2026-12-23T11:13:33.776472+00:00",
+          "tool": "geocode_location",
+          "city": "Екатеринбург",
+          "parameters": {
+            "name": "Екатеринбург",
+            "count": 1,
+            "language": "ru",
+            "format": "json"
+          },
+          "ok": true,
+          "result": {
+            "results": [
+              {
+                "id": 1486209,
+                "name": "Екатеринбург",
+                "latitude": 56.85733,
+                "longitude": 60.61529,
+                "elevation": 278.0,
+                "feature_code": "PPLA",
+                "country_code": "RU",
+                "country": "Россия",
+                "country_id": 2017370,
+                "timezone": "Asia/Yekaterinburg",
+                "population": 1495066,
+                "postcodes": null,
+                "admin1": "Свердловская Область",
+                "admin2": null,
+                "admin3": null,
+                "admin4": null
+              }
+            ],
+            "generationtime_ms": 0.191224
+          }
+        },
+        {
+          "time": "2026-12-23T11:13:34.600848+00:00",
+          "tool": "get_weather_forecast",
+          "city": "Екатеринбург",
+          "parameters": {
+            "latitude": 56.85733,
+            "longitude": 60.61529,
+            "temperature_unit": "celsius",
+            "wind_speed_unit": "ms",
+            "forecast_days": 1,
+            "current_weather": true,
+            "timezone": "Asia/Yekaterinburg"
+          },
+          "ok": true,
+          "result": {
+            "latitude": 56.856808,
+            "longitude": 60.56482,
+            "elevation": 266.0,
+            "timezone": "Asia/Yekaterinburg",
+            "timezone_abbreviation": "GMT+5",
+            "current_weather": {
+              "temperature": -7.0,
+              "windspeed": 3.08,
+              "winddirection": 257.0,
+              "weathercode": 71,
+              "time": "2026-12-23T16:00"
+            },
+            "hourly": null,
+            "daily": null
+          }
+        },
+        {
+          "time": "2026-12-23T11:13:35.599033+00:00",
+          "tool": "interpret_weather_code",
+          "city": null,
+          "parameters": {
+            "weather_code": 71
+          },
+          "ok": true,
+          "result": {
+            "code": 71,
+            "description": "Slight snow fall",
+            "severity": "snow",
+            "icon": "https://openweathermap.org/img/wn/13d@2x.png"
+          }
+        },
+        {
+          "time": "2026-12-23T11:13:38.063171+00:00",
+          "tool": "geocode_location",
+          "city": "Казань",
+          "parameters": {
+            "name": "Казань",
+            "count": 1,
+            "language": "ru",
+            "format": "json"
+          },
+          "ok": true,
+          "result": {
+            "results": [
+              {
+                "id": 551487,
+                "name": "Казань",
+                "latitude": 55.78874,
+                "longitude": 49.12214,
+                "elevation": 61.0,
+                "feature_code": "PPLA",
+                "country_code": "RU",
+                "country": "Россия",
+                "country_id": 2017370,
+                "timezone": "Europe/Moscow",
+                "population": 1243500,
+                "postcodes": null,
+                "admin1": "Татарстан",
+                "admin2": "Gorodskoy Okrug Kazan’",
+                "admin3": null,
+                "admin4": null
+              }
+            ],
+            "generationtime_ms": 0.146009
+          }
+        },
+        {
+          "time": "2026-12-23T11:13:39.119839+00:00",
+          "tool": "get_weather_forecast",
+          "city": "Казань",
+          "parameters": {
+            "latitude": 55.78874,
+            "longitude": 49.12214,
+            "temperature_unit": "celsius",
+            "wind_speed_unit": "ms",
+            "forecast_days": 1,
+            "current_weather": true,
+            "timezone": "Europe/Moscow"
+          },
+          "ok": true,
+          "result": {
+            "latitude": 55.79072,
+            "longitude": 49.10105,
+            "elevation": 70.0,
+            "timezone": "Europe/Moscow",
+            "timezone_abbreviation": "GMT+3",
+            "current_weather": {
+              "temperature": 1.3,
+              "windspeed": 1.5,
+              "winddirection": 217.0,
+              "weathercode": 3,
+              "time": "2026-12-23T14:00"
+            },
+            "hourly": null,
+            "daily": null
+          }
+        },
+        {
+          "time": "2026-12-23T11:13:39.988758+00:00",
+          "tool": "interpret_weather_code",
+          "city": null,
+          "parameters": {
+            "weather_code": 3
+          },
+          "ok": true,
+          "result": {
+            "code": 3,
+            "description": "Overcast",
+            "severity": "cloudy",
+            "icon": "https://openweathermap.org/img/wn/04d@2x.png"
+          }
+        },
+        {
+          "tool": "connection",
+          "parameters": {
+            "broken": true
+          },
+          "ok": false,
+          "error": "All connection attempts failed"
+        }
+      ],
+      "fresh_logs": [
+        {
+          "tool": "connection",
+          "parameters": {
+            "broken": true
+          },
+          "ok": false,
+          "error": "All connection attempts failed"
+        }
+      ]
+    }
+  ],
+  "completed_at": "2026-12-23T11:13:43.394733+00:00",
+  "messages": [
+    {
+      "role": "user",
+      "text": "Какая сейчас погода в Екатеринбурге?"
+    },
+    {
+      "role": "assistant",
+      "text": "Екатеринбург: -7 °C, снег; ветер 3.08 м/с. Время данных: 2026-12-23T16:00."
+    },
+    {
+      "role": "user",
+      "text": "А в Казани?"
+    },
+    {
+      "role": "assistant",
+      "text": "Казань: 1.3 °C, пасмурно; ветер 1.5 м/с. Время данных: 2026-12-23T14:00."
+    },
+    {
+      "role": "user",
+      "text": "А в Москве?"
+    },
+    {
+      "role": "assistant",
+      "text": "Не удалось получить данные: MCP или модель недоступны. Погоду сообщить не могу."
+    }
+  ],
+  "logs": [
+    {
+      "time": "2026-12-23T11:13:33.776472+00:00",
+      "tool": "geocode_location",
+      "city": "Екатеринбург",
+      "parameters": {
+        "name": "Екатеринбург",
+        "count": 1,
+        "language": "ru",
+        "format": "json"
+      },
+      "ok": true,
+      "result": {
+        "results": [
+          {
+            "id": 1486209,
+            "name": "Екатеринбург",
+            "latitude": 56.85733,
+            "longitude": 60.61529,
+            "elevation": 278.0,
+            "feature_code": "PPLA",
+            "country_code": "RU",
+            "country": "Россия",
+            "country_id": 2017370,
+            "timezone": "Asia/Yekaterinburg",
+            "population": 1495066,
+            "postcodes": null,
+            "admin1": "Свердловская Область",
+            "admin2": null,
+            "admin3": null,
+            "admin4": null
+          }
+        ],
+        "generationtime_ms": 0.191224
+      }
+    },
+    {
+      "time": "2026-12-23T11:13:34.600848+00:00",
+      "tool": "get_weather_forecast",
+      "city": "Екатеринбург",
+      "parameters": {
+        "latitude": 56.85733,
+        "longitude": 60.61529,
+        "temperature_unit": "celsius",
+        "wind_speed_unit": "ms",
+        "forecast_days": 1,
+        "current_weather": true,
+        "timezone": "Asia/Yekaterinburg"
+      },
+      "ok": true,
+      "result": {
+        "latitude": 56.856808,
+        "longitude": 60.56482,
+        "elevation": 266.0,
+        "timezone": "Asia/Yekaterinburg",
+        "timezone_abbreviation": "GMT+5",
+        "current_weather": {
+          "temperature": -7.0,
+          "windspeed": 3.08,
+          "winddirection": 257.0,
+          "weathercode": 71,
+          "time": "2026-12-23T16:00"
+        },
+        "hourly": null,
+        "daily": null
+      }
+    },
+    {
+      "time": "2026-12-23T11:13:35.599033+00:00",
+      "tool": "interpret_weather_code",
+      "city": null,
+      "parameters": {
+        "weather_code": 71
+      },
+      "ok": true,
+      "result": {
+        "code": 71,
+        "description": "Slight snow fall",
+        "severity": "snow",
+        "icon": "https://openweathermap.org/img/wn/13d@2x.png"
+      }
+    },
+    {
+      "time": "2026-12-23T11:13:38.063171+00:00",
+      "tool": "geocode_location",
+      "city": "Казань",
+      "parameters": {
+        "name": "Казань",
+        "count": 1,
+        "language": "ru",
+        "format": "json"
+      },
+      "ok": true,
+      "result": {
+        "results": [
+          {
+            "id": 551487,
+            "name": "Казань",
+            "latitude": 55.78874,
+            "longitude": 49.12214,
+            "elevation": 61.0,
+            "feature_code": "PPLA",
+            "country_code": "RU",
+            "country": "Россия",
+            "country_id": 2017370,
+            "timezone": "Europe/Moscow",
+            "population": 1243500,
+            "postcodes": null,
+            "admin1": "Татарстан",
+            "admin2": "Gorodskoy Okrug Kazan’",
+            "admin3": null,
+            "admin4": null
+          }
+        ],
+        "generationtime_ms": 0.146009
+      }
+    },
+    {
+      "time": "2026-12-23T11:13:39.119839+00:00",
+      "tool": "get_weather_forecast",
+      "city": "Казань",
+      "parameters": {
+        "latitude": 55.78874,
+        "longitude": 49.12214,
+        "temperature_unit": "celsius",
+        "wind_speed_unit": "ms",
+        "forecast_days": 1,
+        "current_weather": true,
+        "timezone": "Europe/Moscow"
+      },
+      "ok": true,
+      "result": {
+        "latitude": 55.79072,
+        "longitude": 49.10105,
+        "elevation": 70.0,
+        "timezone": "Europe/Moscow",
+        "timezone_abbreviation": "GMT+3",
+        "current_weather": {
+          "temperature": 1.3,
+          "windspeed": 1.5,
+          "winddirection": 217.0,
+          "weathercode": 3,
+          "time": "2026-12-23T14:00"
+        },
+        "hourly": null,
+        "daily": null
+      }
+    },
+    {
+      "time": "2026-12-23T11:13:39.988758+00:00",
+      "tool": "interpret_weather_code",
+      "city": null,
+      "parameters": {
+        "weather_code": 3
+      },
+      "ok": true,
+      "result": {
+        "code": 3,
+        "description": "Overcast",
+        "severity": "cloudy",
+        "icon": "https://openweathermap.org/img/wn/04d@2x.png"
+      }
+    },
+    {
+      "tool": "connection",
+      "parameters": {
+        "broken": true
+      },
+      "ok": false,
+      "error": "All connection attempts failed"
+    }
+  ]
+}
